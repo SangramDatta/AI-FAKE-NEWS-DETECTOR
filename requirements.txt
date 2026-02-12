@@ -1,0 +1,7 @@
+streamlit
+google-generativeai
+newspaper3k
+python-dotenv
+beautifulsoup4
+requests
+lxml_html_clean
